@@ -1,21 +1,20 @@
 list of all sensors and their properties. ( f: set by fritzbox, d: set by device )
-* alarm sensor v0
+* alarm sensor
   * d: arlam state
-* temperature sensor v0
+* temperature sensor
   * measured temperature ( 0.1° - 0.5° steps )
   * f: offset
-* switch/socket v0
+* switch/socket
   * on/off
   * f: switch mode ( schedule/manuel )
   * f: device locked
   * f: device api locked
-* energymeter v1
+* energymeter
   * measured power
   * measured voltage
   * metered power
-  * measured current ( >= v1 )( calculated )
-* thermostat v0
-  * on/off
+  * measured current ( calculated )
+* thermostat
   * measured temperature ( 0.5° steps )
   * target temperature ( 0.5° steps )
   * f: comfort temperature
@@ -26,6 +25,6 @@ list of all sensors and their properties. ( f: set by fritzbox, d: set by device
   * d: battery low warning
   * d: open window
   * d: device error
-* fritzbox v1
+* fritzbox
   * f: os version
   * f: alarm update available 
