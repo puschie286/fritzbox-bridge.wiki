@@ -9,7 +9,12 @@ list of all sensors and their properties
 * blind
   * blind mode
   * end position setup missing ( warning )
+  * obstacle / temperature alarm ( warning )
   * open / close / stop button
+* humidity sensor
+  * humidity ( 0 - 100% )
+* button
+  * none ( triggers when pressed )
 * switch/socket
   * on/off
   * switch mode ( schedule/manuel )
