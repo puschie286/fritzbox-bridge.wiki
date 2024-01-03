@@ -3,6 +3,11 @@ list of all sensors and their properties
   * arlam state
 * level control
   * level control ( 0 - 100% )
+* color control
+  * color mode ( color / temperature )
+  * color temperature
+  * color saturation
+  * color hue
 * temperature sensor
   * measured temperature ( 0.1° - 0.5° steps )
   * offset
